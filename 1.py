@@ -1,6 +1,6 @@
 def dec(func):
     def inner(x, y):
-        func(x, y)
+        func(x*y, x/y)
         print("Ending this function")
 
     return inner
@@ -13,4 +13,4 @@ def fun(a, b):
 print(f"fun:{fun}")
 
 
-fun(200, 0.5)
+fun(10,20)
